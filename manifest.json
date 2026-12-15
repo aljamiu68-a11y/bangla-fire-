@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "description": "A battle royal game inspired by free fire .built for mobile device",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "bangla-fire-",
+  "orientation": "landscape",
+  "scope": "/",
+  "short_name": "bangla-fire-",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "com.banglafire.game"
+}
